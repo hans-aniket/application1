@@ -113,7 +113,7 @@ async function runAgentChat(messages) {
 
   for (let step = 0; step < 4; step++) {
     const completion = await groq.chat.completions.create({
-      model: 'llama-3.3-70b-versatile',
+      model: 'openai/gpt-oss-120b',
       messages: conversation,
       tools: TOOLS,
       tool_choice: 'auto',
