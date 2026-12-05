@@ -2,8 +2,8 @@ import { describe, it, expect } from 'vitest';
 import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
-const { parseAndCleanCSV, SAMPLE_MESSY_CSV } = require('../api/utils/csvCleaner');
-const { chunkDocument, searchPolicyChunks } = require('../api/utils/rag');
+const { parseAndCleanCSV, SAMPLE_MESSY_CSV } = require('../server/utils/csvCleaner');
+const { chunkDocument, searchPolicyChunks } = require('../server/utils/rag');
 
 describe('Messy CSV Cleaner', () => {
   it('cleans headers, whitespace, emails, stages, and removes duplicates/invalid rows', () => {

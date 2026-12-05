@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev:api": "node api/dev.js",
+    "dev:api": "node server/dev.js",
+    "build": "cd client && npm install && npm run build",
     "test": "vitest run"
   },
   "keywords": [],
