@@ -1,7 +1,7 @@
-const Job = require('../models/Job');
-const Candidate = require('../models/Candidate');
-const PolicyDoc = require('../models/PolicyDoc');
-const { chunkDocument } = require('./rag');
+const Job = require('./models/Job');
+const Candidate = require('./models/Candidate');
+const PolicyDoc = require('./models/PolicyDoc');
+const { chunkDocument } = require('./utils/rag');
 
 const SAMPLE_POLICY = `# Defitex Hiring Policy & Interview Guide
 
